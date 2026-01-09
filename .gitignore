@@ -1,0 +1,18 @@
+# Defaults
+.DS_Store
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+.npm/
+
+# Project
+backend/db_data/
+*.log
